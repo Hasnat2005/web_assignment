@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #eef2f1; color: #17302b; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 24px; }
+label { flex: 1 1 160px; display: grid; gap: 4px; font-weight: 600; }
+input, button { font: inherit; padding: 9px 12px; border-radius: 4px; border: 1px solid #9bb0ab; }
+button { background: #0f6b58; border-color: #0f6b58; color: #fff; cursor: pointer; }
+.error { color: #a32020; width: 100%; margin: 0; }
+.table { overflow-x: auto; background: #fff; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid #dde6e4; }
+th:last-child, td:last-child { text-align: right; }
